@@ -8,7 +8,7 @@
     "turbo-net": "file:../turbo-net"
   },
   "devDependencies": {
-    "autocannon": "^2.4.1",
+    "autocannon": "^9.0.0",
     "chalk": "^2.4.1",
     "cli-table": "^0.3.1",
     "express": "^4.16.3",
