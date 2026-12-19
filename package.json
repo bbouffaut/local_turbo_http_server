@@ -6,7 +6,7 @@
     "http-parser-js": "^0.5.2",
     "napi-macros": "^2.0.0",
     "node-gyp-build": "^4.2.2",
-    "rewire": "^5.0.0",
+    "rewire": "^9.0.1",
     "turbo-http": "file:lib/turbo-http",
     "turbo-net": "file:lib/turbo-net",
     "unordered-set": "^2.0.1"
